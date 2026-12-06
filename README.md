@@ -4,7 +4,7 @@ Production-grade, **256 MB HTTP-only** Model Context Protocol (MCP) Servers and 
 
 Every server uses **Limited permissions**, zero browser bloat, strict SSRF protection, and **Pay-Per-Event pricing with $0 charge on failed or invalid domains**.
 
-## Live Paid MCP Servers (5 Servers)
+## Live Paid MCP Servers (6 Servers)
 
 | # | Server | What It Does | Pricing (PPE) | Remote MCP Endpoint |
 | :-: | :--- | :--- | :--- | :--- |
@@ -13,6 +13,7 @@ Every server uses **Limited permissions**, zero browser bloat, strict SSRF prote
 | 3 | **[Shopify Store Intelligence, Apps & Price Monitor MCP](https://apify.com/swiftforged/shopify-store-intelligence-mcp)** | 55+ Shopify apps & ad pixels, Store Maturity Score, full catalog & collection pricing, built-in Daily Change Detection (KV Store), and change-only Slack/Discord/n8n webhooks. | `$1.50 / 1k` stores (non-Shopify free) | `https://swiftforged--shopify-store-intelligence-mcp.apify.actor/mcp` |
 | 4 | **[WooCommerce Store Intel, Plugins & Price Monitor MCP](https://apify.com/swiftforged/woocommerce-store-intelligence-mcp)** | Store API + automatic HTML/JSON-LD fallback, 30+ WP plugins & ad pixels, Maturity Score, built-in Daily Change Detection, and change-only webhooks. | `$1.50 / 1k` stores (non-Woo free) | `https://swiftforged--woocommerce-store-intelligence-mcp.apify.actor/mcp` |
 | 5 | **[Website & Sitemap Change Monitor MCP - Price & Diff Alerts](https://apify.com/swiftforged/website-change-sitemap-monitor-mcp)** | CSS selector scoping, regex noise & auto-date filtering, JSON-LD price/stock diff, keyword watchlist alerts, `/sitemap.xml` URL diff, and change-only webhooks. | `$1.50 / 1k` checks (failed pages free) | `https://swiftforged--website-change-sitemap-monitor-mcp.apify.actor/mcp` |
+| 6 | **[Domain WHOIS, SSL Expiry, DMARC, SPF & DKIM Auditor MCP](https://apify.com/swiftforged/domain-whois-ssl-dmarc-mcp)** | ICANN RDAP/WHOIS age & expiry, live SSL cert expiry, recursive SPF 10-lookup check, DMARC, 20+ DKIM selectors + key strength, BIMI, MTA-STS, Google/Yahoo bulk-sender score. | `$0.80 / 1k` domains (NXDOMAIN free) | `https://swiftforged--domain-whois-ssl-dmarc-mcp.apify.actor/mcp` |
 
 ## 30-Second Remote MCP Setup (Claude, Cursor, Windsurf)
 
@@ -21,8 +22,8 @@ Add any server to your `mcpServers` config using your Apify API token:
 ```json
 {
   "mcpServers": {
-    "swiftforged-b2b-enricher": {
-      "url": "https://swiftforged--b2b-domain-enricher-mcp.apify.actor/mcp",
+    "swiftforged-domain-auditor": {
+      "url": "https://swiftforged--domain-whois-ssl-dmarc-mcp.apify.actor/mcp",
       "headers": {
         "Authorization": "Bearer YOUR_APIFY_TOKEN"
       }
@@ -40,5 +41,5 @@ Import directly from `/workflows`:
 
 ## Official MCP Registry & Live Compliance Grader
 
-- **Official MCP Registry Namespace:** `io.github.CPOFPUNJAB/*` (all 5 servers published)
+- **Official MCP Registry Namespace:** `io.github.CPOFPUNJAB/*` (all 6 servers published)
 - **Free Live EU EAA & AI GEO Grader:** [https://audit.swiftforged.com/](https://audit.swiftforged.com/)
