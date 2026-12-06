@@ -1,63 +1,44 @@
-# SwiftForged MCP Tools — 4 Production Remote MCP Servers & Free n8n Workflows
+# SwiftForged Paid MCP Server Suite
 
-Production multi-tenant **Streamable HTTP MCP Servers** (`256 MB` HTTP-only) hosted on **Apify Store** and indexed on the **Official MCP Registry** for **Claude, ChatGPT, Cursor, VS Code, n8n, and Make**.
+Production-grade, **256 MB HTTP-only** Model Context Protocol (MCP) Servers and Batch Actors on Apify Store—built for **AI Agents (Claude, Cursor, Windsurf, LangGraph)**, **n8n / Make workflows**, **RevOps**, and **E-commerce Intelligence**.
 
-- **Free Interactive Web Grader:** [https://audit.swiftforged.com/](https://audit.swiftforged.com/)
-- **Free n8n Workflow #1 (B2B Enrichment + EU EAA Audit):** [`workflows/swiftforged-eu-eaa-b2b-enrichment-n8n.json`](./workflows/swiftforged-eu-eaa-b2b-enrichment-n8n.json)
-- **Free n8n Workflow #2 (Daily Shopify & WooCommerce Price-Drop Alerts):** [`workflows/swiftforged-daily-ecommerce-price-monitor-n8n.json`](./workflows/swiftforged-daily-ecommerce-price-monitor-n8n.json)
+Every server uses **Limited permissions**, zero browser bloat, strict SSRF protection, and **Pay-Per-Event pricing with $0 charge on failed or invalid domains**.
 
-## 1. EU EAA Accessibility & AI-Search GEO Auditor MCP
-Real-time **EU European Accessibility Act (WCAG 2.1 AA)** technical pre-check and **AI-Search GEO** audit (`/llms.txt`, `robots.txt` AI crawlers, `sitemap.xml`, JSON-LD).
-- **Official MCP Registry:** `io.github.CPOFPUNJAB/eu-eaa-geo-auditor-mcp`
-- **Apify Store:** [https://apify.com/swiftforged/eu-eaa-geo-auditor-mcp](https://apify.com/swiftforged/eu-eaa-geo-auditor-mcp)
-- **Pricing:** `$5.00–$15.00 / 1,000 audits`
+## Live Paid MCP Servers (5 Servers)
 
-## 2. B2B Domain Enricher MCP
-Extract verified public B2B emails, phones, LinkedIn/social profiles, 20+ tech stack & ad-pixel signals, and `/careers` hiring signals.
-- **Official MCP Registry:** `io.github.CPOFPUNJAB/b2b-domain-enricher-mcp`
-- **Apify Store:** [https://apify.com/swiftforged/b2b-domain-enricher-mcp](https://apify.com/swiftforged/b2b-domain-enricher-mcp)
-- **Pricing:** `$5.00 / 1,000 enriched domains`
+| # | Server | What It Does | Pricing (PPE) | Remote MCP Endpoint |
+| :-: | :--- | :--- | :--- | :--- |
+| 1 | **[EU EAA WCAG 2.2, AI GEO, llms.txt Generator & Security MCP](https://apify.com/swiftforged/eu-eaa-geo-auditor-mcp)** | 4-in-1 audit: EU EAA WCAG 2.2 AA accessibility, AI-search GEO (12 AI bots + `/llms.txt`), auto-generated `llms.txt` & `llms-full.txt`, Technical SEO, Schema.org & HTTP Security Headers. | `$15.00 / 1k` full audit, `$5.00 / 1k` GEO quick check | `https://swiftforged--eu-eaa-geo-auditor-mcp.apify.actor/mcp` |
+| 2 | **[B2B Domain Enricher MCP - Emails, MX, EU Legal & Tech](https://apify.com/swiftforged/b2b-domain-enricher-mcp)** | Public emails, phones, socials, live DNS MX/SPF/DMARC email provider, EU VAT/SIRET/UK Reg from `/impressum` & `/contact`, 55+ tech & ad pixels, hiring signals, and 0-100 Lead Score. | `$1.50 / 1k` domains (`$0` start fee) | `https://swiftforged--b2b-domain-enricher-mcp.apify.actor/mcp` |
+| 3 | **[Shopify Store Intelligence, Apps & Price Monitor MCP](https://apify.com/swiftforged/shopify-store-intelligence-mcp)** | 55+ Shopify apps & ad pixels, Store Maturity Score, full catalog & collection pricing, built-in Daily Change Detection (KV Store), and change-only Slack/Discord/n8n webhooks. | `$1.50 / 1k` stores (non-Shopify free) | `https://swiftforged--shopify-store-intelligence-mcp.apify.actor/mcp` |
+| 4 | **[WooCommerce Store Intel, Plugins & Price Monitor MCP](https://apify.com/swiftforged/woocommerce-store-intelligence-mcp)** | Store API + automatic HTML/JSON-LD fallback, 30+ WP plugins & ad pixels, Maturity Score, built-in Daily Change Detection, and change-only webhooks. | `$1.50 / 1k` stores (non-Woo free) | `https://swiftforged--woocommerce-store-intelligence-mcp.apify.actor/mcp` |
+| 5 | **[Website & Sitemap Change Monitor MCP - Price & Diff Alerts](https://apify.com/swiftforged/website-change-sitemap-monitor-mcp)** | CSS selector scoping, regex noise & auto-date filtering, JSON-LD price/stock diff, keyword watchlist alerts, `/sitemap.xml` URL diff, and change-only webhooks. | `$1.50 / 1k` checks (failed pages free) | `https://swiftforged--website-change-sitemap-monitor-mcp.apify.actor/mcp` |
 
-## 3. Shopify Store Intelligence & Competitor Pricing MCP (v1.1.0 — Daily Diff Mode)
-Live catalog pricing (`min`/`avg`/`max`), stock counts, active discounts, newest launches, Shopify theme, currency, 18+ apps/ad pixels, and **built-in Daily Change Detection** (`priceDrops`, `newProducts`, `wentOutOfStock`).
-- **Official MCP Registry:** `io.github.CPOFPUNJAB/shopify-store-intelligence-mcp`
-- **Apify Store:** [https://apify.com/swiftforged/shopify-store-intelligence-mcp](https://apify.com/swiftforged/shopify-store-intelligence-mcp)
-- **Pricing:** `$5.00 / 1,000 analyzed stores`
+## 30-Second Remote MCP Setup (Claude, Cursor, Windsurf)
 
-## 4. WooCommerce Store Intelligence & Competitor Pricing MCP (v1.0.0 — Daily Diff Mode)
-Live WooCommerce Store API pricing (`min`/`avg`/`max`), stock counts, active sales, WordPress theme, 18+ plugins & ad pixels, and **built-in Daily Change Detection**.
-- **Official MCP Registry:** `io.github.CPOFPUNJAB/woocommerce-store-intelligence-mcp`
-- **Apify Store:** [https://apify.com/swiftforged/woocommerce-store-intelligence-mcp](https://apify.com/swiftforged/woocommerce-store-intelligence-mcp)
-- **Pricing:** `$5.00 / 1,000 analyzed stores`
-
-## Connect All 4 Servers in 30 Seconds (Claude Desktop / Cursor / MCP Clients)
+Add any server to your `mcpServers` config using your Apify API token:
 
 ```json
 {
   "mcpServers": {
-    "swiftforged-eu-eaa-geo-auditor": {
-      "type": "http",
-      "url": "https://swiftforged--eu-eaa-geo-auditor-mcp.apify.actor/mcp",
-      "headers": { "Authorization": "Bearer YOUR_APIFY_API_TOKEN" }
-    },
-    "swiftforged-b2b-domain-enricher": {
-      "type": "http",
+    "swiftforged-b2b-enricher": {
       "url": "https://swiftforged--b2b-domain-enricher-mcp.apify.actor/mcp",
-      "headers": { "Authorization": "Bearer YOUR_APIFY_API_TOKEN" }
-    },
-    "swiftforged-shopify-intelligence": {
-      "type": "http",
-      "url": "https://swiftforged--shopify-store-intelligence-mcp.apify.actor/mcp",
-      "headers": { "Authorization": "Bearer YOUR_APIFY_API_TOKEN" }
-    },
-    "swiftforged-woocommerce-intelligence": {
-      "type": "http",
-      "url": "https://swiftforged--woocommerce-store-intelligence-mcp.apify.actor/mcp",
-      "headers": { "Authorization": "Bearer YOUR_APIFY_API_TOKEN" }
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
     }
   }
 }
 ```
 
-## Custom Bulk B2B Compliance & Ecommerce Datasets
-Request a ready-to-use CSV/JSON feed at [https://audit.swiftforged.com/](https://audit.swiftforged.com/).
+## Free 1-Click n8n Daily Automation Workflows
+
+Import directly from `/workflows`:
+
+1. **[EU EAA + B2B Enrichment Daily Pipeline](workflows/swiftforged-eu-eaa-b2b-enrichment-n8n.json)** - Enriches domains and audits EU EAA / AI-search GEO readiness in one automated pass.
+2. **[Daily E-commerce Competitor Price & Stock Monitor](workflows/swiftforged-daily-ecommerce-price-monitor-n8n.json)** - Runs daily price-drop, new-launch, and stockout detection across Shopify & WooCommerce competitors.
+
+## Official MCP Registry & Live Compliance Grader
+
+- **Official MCP Registry Namespace:** `io.github.CPOFPUNJAB/*` (all 5 servers published)
+- **Free Live EU EAA & AI GEO Grader:** [https://audit.swiftforged.com/](https://audit.swiftforged.com/)
