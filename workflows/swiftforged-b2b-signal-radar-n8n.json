@@ -1,0 +1,140 @@
+{
+  "name": "SwiftForged B2B Signal Radar MCP — Daily High-Intent Lead Alerts",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "cronExpression",
+              "expression": "0 9 * * 1-5"
+            }
+          ]
+        }
+      },
+      "id": "schedule-trigger",
+      "name": "Daily 09:00 Trigger",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [240, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/swiftforged~b2b-signal-startup-lead-radar-mcp/run-sync-get-dataset-items",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "token",
+              "value": "={{ $env.APIFY_API_TOKEN }}"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"keywords\": [\"looking for agency\", \"accessibility audit\", \"MCP server\", \"AI automation\"],\n  \"sources\": [\"hackernews\", \"producthunt\", \"reddit\", \"googlenews\", \"github\"],\n  \"minIntentScore\": 70,\n  \"maxResults\": 25\n}",
+        "options": {}
+      },
+      "id": "apify-signal-radar",
+      "name": "Run SwiftForged B2B Signal Radar MCP",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [500, 300]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "number": [
+            {
+              "value1": "={{ $json.intentScore }}",
+              "operation": "largerEqual",
+              "value2": 75
+            }
+          ]
+        }
+      },
+      "id": "filter-high-intent",
+      "name": "Filter Intent Score >= 75",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [760, 300]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "lead-source",
+              "name": "source",
+              "value": "={{ $json.source }}",
+              "type": "string"
+            },
+            {
+              "id": "lead-score",
+              "name": "intentScore",
+              "value": "={{ $json.intentScore }}",
+              "type": "number"
+            },
+            {
+              "id": "lead-title",
+              "name": "title",
+              "value": "={{ $json.title }}",
+              "type": "string"
+            },
+            {
+              "id": "lead-url",
+              "name": "url",
+              "value": "={{ $json.url }}",
+              "type": "string"
+            }
+          ]
+        }
+      },
+      "id": "format-alert",
+      "name": "Format Qualified Lead Payload",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [1020, 240]
+    }
+  ],
+  "connections": {
+    "Daily 09:00 Trigger": {
+      "main": [
+        [
+          {
+            "node": "Run SwiftForged B2B Signal Radar MCP",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Run SwiftForged B2B Signal Radar MCP": {
+      "main": [
+        [
+          {
+            "node": "Filter Intent Score >= 75",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Filter Intent Score >= 75": {
+      "main": [
+        [
+          {
+            "node": "Format Qualified Lead Payload",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  }
+}
