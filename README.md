@@ -1,42 +1,53 @@
-# SwiftForged Production Remote MCP Servers (256 MB HTTP-Only)
+# SwiftForged — Production 256 MB Remote MCP Servers
 
-Lightweight, zero-browser **Paid Remote MCP Servers** engineered for **Claude Desktop, Claude Code, Cursor, Windsurf, ChatGPT, and n8n**—live on **Apify Store** and indexed in the **Official MCP Registry (`io.github.CPOFPUNJAB/*`)**.
+[License: MIT](https://www.google.com/search?q=LICENSE)
+[MCP Servers](https://www.google.com/search?q=https%3A%2F%2Fapify.com%2Fswiftforged)
+[](https://swiftforged.com)
 
-- **Memory Footprint:** 256 MB pure Node.js HTTP/DNS/TLS (zero Playwright/Chromium cold starts)
-- **Measured Compute Cost:** ~$0.13 per 1,000 runs | **100% run success rate**
-- **Fair Zero-Waste Billing:** `$0` charged on dead domains, 404s, NXDOMAIN, or non-matching storefronts
-- **AI-Agent Native:** Strict **Limited Permissions**, built-in SSRF protection, and Streamable HTTP `/mcp`
+Lightweight, zero-browser **Remote Model Context Protocol (MCP)** servers engineered for **Claude Desktop, Cursor, Windsurf, and n8n**.
 
----
-
-## Featured Flagship: All-in-One 10-Tool MCP Server (Zero API Keys)
-
-| Server | Included Tools | Pricing (Pay-Per-Event) | Apify Store | Official MCP Registry |
-| :--- | :--- | :--- | :--- | :--- |
-| **B2B & Web Intelligence MCP (10 Tools)** | `enrich_b2b_domain`, `audit_eu_eaa_geo`, `generate_llms_txt`, `analyze_shopify_store`, `analyze_woocommerce_store`, `audit_domain_security`, `extract_website_contacts`, `extract_sitemap_urls`, `check_website_tech_stack`, `fetch_clean_markdown` | **$3.00 / 1k** (Gold **$2.10 / 1k**) | [Open in Store](https://apify.com/swiftforged/b2b-web-intel-mcp) | `io.github.CPOFPUNJAB/b2b-web-intel-mcp` |
+Every SwiftForged Actor runs on pure HTTP/JSON/RSS inside a **256 MB Node.js container** (~$0.13 per 1,000 runs compute), supports **Streamable HTTP (`/mcp`)**, enforces **SSRF protection**, and charges **$0 on empty runs or unreachable domains**.
 
 ---
 
-## All 6 Specialized Production MCP Servers
+## Flagship Remote MCP Servers
 
-| # | MCP Server | Core Capability | Pricing (Pay-Per-Event) | Apify Store |
-| :--- | :--- | :--- | :--- | :--- |
-| **1** | **EU EAA WCAG 2.2, AI GEO & llms.txt Auditor** | 4-in-1 compliance, 12 AI crawlers (GPTBot, ClaudeBot, PerplexityBot), Security Headers + auto-generated `llms.txt` & `llms-full.txt` | From **$10.50 / 1k** (GEO from **$3.50 / 1k**) | [Open in Store](https://apify.com/swiftforged/eu-eaa-geo-auditor-mcp) |
-| **2** | **B2B Domain Enricher MCP** | Live DNS MX/SPF/DMARC, `/contact` & `/impressum` EU VAT/SIRET/UK Reg, 55+ tech & pixels, 0–100 Lead Score | From **$1.05 / 1k** (`$0` dead domains) | [Open in Store](https://apify.com/swiftforged/b2b-domain-enricher-mcp) |
-| **3** | **Shopify Store Intelligence & Price Monitor** | Full catalog/collection pricing, 55+ Shopify apps & pixels, Built-In Daily Change Detection & webhooks | From **$1.05 / 1k** (`$0` non-Shopify) | [Open in Store](https://apify.com/swiftforged/shopify-store-intelligence-mcp) |
-| **4** | **WooCommerce Store Intel & Price Monitor** | Store API + automatic HTML/JSON-LD fallback, 30+ WP plugins & pixels, Built-In Daily Change Detection | From **$1.05 / 1k** (`$0` non-Woo) | [Open in Store](https://apify.com/swiftforged/woocommerce-store-intelligence-mcp) |
-| **5** | **Website & Sitemap Change Monitor MCP** | Competitor pricing & `/sitemap.xml` diffing, CSS selector scoping, regex noise filters & JSON-LD price/stock alerts | **$1.50 / 1k checks** | [Open in Store](https://apify.com/swiftforged/website-change-sitemap-monitor-mcp) |
-| **6** | **Domain WHOIS, SSL Expiry & DMARC Auditor** | ICANN RDAP/WHOIS expiry, live TLS/SSL cert expiry, recursive RFC 7208 SPF 10-lookup counter, DMARC, 20+ DKIM selectors, BIMI & MTA-STS | From **$0.56 / 1k** (`$0` NXDOMAIN) | [Open in Store](https://apify.com/swiftforged/domain-whois-ssl-dmarc-mcp) |
+| Actor / MCP Server | Primary Capability | Apify Store |
+| :--- | :--- | :--- |
+| **B2B Signal & Startup Lead Radar MCP** | Scans 5 live intent sources (Hacker News, Product Hunt, Reddit, Google News, GitHub Trending) with deterministic 0–100 intent scoring | [Open in Store](https://apify.com/swiftforged/b2b-signal-startup-lead-radar-mcp) |
+| **EU EAA WCAG 2.2, AI GEO & llms.txt Auditor** | Full EU Accessibility Act (WCAG 2.2 AA), AI Search (GEO/AEO) readiness, and `llms.txt` generation | [Open in Store](https://www.google.com/search?q=https%3A%2F%2Fapify.com%2Fswiftforged%2Feu-eaa-geo-auditor-mcp) |
+| **B2B & Web Intelligence MCP (10 Tools)** | Unified 10-tool server: B2B enrichment, GEO/EAA audit, `llms.txt`, Shopify/WooCommerce intel, SSL/DMARC, contacts, sitemaps, tech stack & markdown | [Open in Store](https://apify.com/swiftforged/b2b-web-intel-mcp) |
+
+## Specialized Production MCP Servers
+
+| Actor / MCP Server | Primary Capability | Apify Store |
+| :--- | :--- | :--- |
+| **Reddit Buying-Intent & Lead Signal MCP** | Captures live "looking for", "alternative to", and budget threads with 0–100 intent scoring | [Open in Store](https://www.google.com/search?q=https%3A%2F%2Fapify.com%2Fswiftforged%2Freddit-buying-intent-mcp) |
+| **B2B Domain Enricher MCP** | Extracts verified company metadata, contacts, social links, and tech stack from any domain | [Open in Store](https://www.google.com/search?q=https%3A%2F%2Fapify.com%2Fswiftforged%2Fb2b-domain-enricher-mcp) |
+| **Shopify Store Intelligence & Price Monitor** | Audits catalogs, pricing tiers, variants, apps, and store structure without headless browsers | [Open in Store](https://www.google.com/search?q=https%3A%2F%2Fapify.com%2Fswiftforged%2Fshopify-store-intelligence-mcp) |
+| **WooCommerce Store Intel & Price Monitor** | Extracts WooCommerce catalog pricing, stock signals, and store metadata via lightweight HTTP | [Open in Store](https://www.google.com/search?q=https%3A%2F%2Fapify.com%2Fswiftforged%2Fwoocommerce-store-intelligence-mcp) |
+| **Website & Sitemap Change Monitor MCP** | Tracks sitemap additions, page updates, and content diffs for competitor & SEO monitoring | [Open in Store](https://www.google.com/search?q=https%3A%2F%2Fapify.com%2Fswiftforged%2Fwebsite-change-sitemap-monitor-mcp) |
+| **Domain WHOIS, SSL Expiry & DMARC Auditor** | Security & deliverability diagnostics: WHOIS, SSL expiry countdown, SPF/DKIM/DMARC | [Open in Store](https://www.google.com/search?q=https%3A%2F%2Fapify.com%2Fswiftforged%2Fdomain-whois-ssl-dmarc-mcp) |
+
+> **Transparent Pricing:** All 9 servers use Pay-Per-Event billing on the Apify Store ($0 on empty runs or dead domains), with automatic **Bronze / Silver / Gold Apify Store Discounts (up to 30% off)** for higher-tier Apify accounts.
 
 ---
 
-## 30-Second Quickstart (Claude Desktop, Cursor, Windsurf, n8n)
+## 30-Second Quickstart
 
-Drop the flagship 10-tool server straight into your MCP client config using your single Apify API token:
+### 1. Claude Desktop, Cursor & Windsurf (`mcpServers` JSON)
+
+Replace `YOUR_APIFY_TOKEN` with your token from [Apify Console](https://www.google.com/search?q=https%3A%2F%2Fconsole.apify.com%2Fsettings%2Fintegrations):
 
 ```json
 {
   "mcpServers": {
+    "swiftforged-b2b-signal-radar": {
+      "url": "https://swiftforged--b2b-signal-startup-lead-radar-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    },
     "swiftforged-b2b-web-intel": {
       "url": "https://swiftforged--b2b-web-intel-mcp.apify.actor/mcp",
       "headers": {
@@ -47,8 +58,19 @@ Drop the flagship 10-tool server straight into your MCP client config using your
 }
 ```
 
-## Free 1-Click Daily n8n Workflows
+### 2. n8n (Native MCP Client Node or HTTP Request)
 
-Check the `n8n-workflows/` folder in this repository for ready-to-import daily automation templates (EU EAA + B2B Enrichment Pipeline and Daily E-Commerce Competitor Price Monitor).
+- **MCP Client Tool Node:** Set **Endpoint URL** to `https://swiftforged--b2b-signal-startup-lead-radar-mcp.apify.actor/mcp`, select **Header Auth**, and pass `Authorization: Bearer YOUR_APIFY_TOKEN`.
+- **1-Click Ready-to-Import Templates:** Import any JSON template from the [workflows/](https://www.google.com/search?q=workflows%2F) directory directly into n8n:
+  - [workflows/swiftforged-b2b-signal-radar-n8n.json](https://www.google.com/search?q=workflows%2Fswiftforged-b2b-signal-radar-n8n.json) — Daily 5-source B2B intent radar filtering `intentScore >= 75`
+  - [workflows/swiftforged-eu-eaa-b2b-enrichment-n8n.json](https://www.google.com/search?q=workflows%2Fswiftforged-eu-eaa-b2b-enrichment-n8n.json) — Automated EU EAA WCAG 2.2 & B2B enrichment pipeline
+  - [workflows/swiftforged-daily-ecommerce-price-monitor-n8n.json](https://www.google.com/search?q=workflows%2Fswiftforged-daily-ecommerce-price-monitor-n8n.json) — Daily Shopify & WooCommerce competitor price monitor
 
-Built by **Muhammad Suleman** · [SwiftForged](https://apify.com/swiftforged)
+---
+
+## Links & Support
+
+- **Studio Website:** [swiftforged.com](https://swiftforged.com)
+- **Apify Store Profile:** [apify.com/swiftforged](https://www.google.com/search?q=https%3A%2F%2Fapify.com%2Fswiftforged)
+- **Engineering Tutorials:** [swiftforged.medium.com](https://www.google.com/search?q=https%3A%2F%2Fswiftforged.medium.com)
+- **Direct Contact:** `suleman@swiftforged.com`
